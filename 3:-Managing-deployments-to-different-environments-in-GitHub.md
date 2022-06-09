@@ -1,0 +1,5 @@
+You can manage deployments to multiple environments when you use workflows in GitHub. For example, you can make sure that an approval is required before a pipeline deploys to a production environment.
+
+You can configure [environment settings](https://docs.github.com/en/actions/deployment/targeting-different-environments/using-environments-for-deployment?WT.mc_id=DP-MVP-5004032) in GitHub to setup these different environments, as long as your repository is public **or** you are using GitHub Enterprise. Afterwards, you can specify required reviewers for each environment.
+
+To specify these environments in GitHub Action workflows you specify the environment in the YAML code. As you can see in the ['Using an environment'](https://docs.github.com/en/actions/deployment/targeting-different-environments/using-environments-for-deployment?WT.mc_id=DP-MVP-5004032#using-an-environment) section of the GitHub documentation.
